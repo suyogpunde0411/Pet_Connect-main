@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="PetConnect Automation Suite" parallel="false">
+    <listeners>
+        <listener class-name="com.petconnect.automation.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Pet Booking E2E">
+        <classes>
+            <class name="com.petconnect.automation.tests.PetPurchaseE2ETest"/>
+        </classes>
+    </test>
+</suite>
